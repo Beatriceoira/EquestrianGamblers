@@ -1,0 +1,7 @@
+C:\Users\biank\Source\Repos\b00potpot\EquestrianGamblers\bin\Debug\EquestrianGamblers.exe.config
+C:\Users\biank\Source\Repos\b00potpot\EquestrianGamblers\bin\Debug\EquestrianGamblers.exe
+C:\Users\biank\Source\Repos\b00potpot\EquestrianGamblers\bin\Debug\EquestrianGamblers.pdb
+C:\Users\biank\Source\Repos\b00potpot\EquestrianGamblers\obj\Debug\EquestrianGamblers.csproj.AssemblyReference.cache
+C:\Users\biank\Source\Repos\b00potpot\EquestrianGamblers\obj\Debug\EquestrianGamblers.csproj.CoreCompileInputs.cache
+C:\Users\biank\Source\Repos\b00potpot\EquestrianGamblers\obj\Debug\EquestrianGamblers.exe
+C:\Users\biank\Source\Repos\b00potpot\EquestrianGamblers\obj\Debug\EquestrianGamblers.pdb
