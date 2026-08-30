@@ -11,15 +11,6 @@ namespace EquestrianGamblers
     internal class StartUI
     {
         internal static List<Betters> bettors = new List<Betters>();
-        /// <summary>
-        /// Unimportant. Just Credits.
-        /// </summary>
-        public static void Credit()
-        {
-            Console.WriteLine("MIDTERMS\n\n");
-            Console.WriteLine("Made by.");
-            Console.WriteLine("Anthonette Llorhayne S. Yao");
-        }
 
         public static void TitleScreen()
         {
